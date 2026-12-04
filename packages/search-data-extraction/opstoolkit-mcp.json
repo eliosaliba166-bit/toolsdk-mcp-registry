@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "OpsToolkit MCP",
+  "packageName": "opstoolkit-mcp",
+  "description": "12 MCP tools backed by pay-per-result Apify Actors: local business leads, company contacts, email validation, website and document to Markdown, OCR incl. Arabic, SEO audits, tech stack detection and SEC EDGAR data.",
+  "url": "https://github.com/eliosaliba166-bit/opstoolkit-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Your Apify API token; runs are billed to your Apify account",
+      "required": true,
+      "secret": true
+    },
+    "OPSTOOLKIT_MAX_COST_USD": {
+      "description": "Maximum cost per tool call in USD (default 1)",
+      "required": false
+    }
+  }
+}
